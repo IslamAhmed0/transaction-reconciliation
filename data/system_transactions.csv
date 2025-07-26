@@ -1,0 +1,6 @@
+transactionId,amount,currency,status
+txn_12345,145.00,USD,completed
+txn_67890,75.50,EUR,completed
+txn_77777,50.00,USD,completed
+txn_11223,99.99,GBP,pending
+

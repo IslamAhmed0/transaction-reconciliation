@@ -1,0 +1,6 @@
+providerTransactionId,amount,currency,status
+txn_12345,150.00,USD,succeeded
+txn_67890,75.50,EUR,completed
+txn_99999,200.00,USD,succeeded
+txn_54321,120.00,GBP,failed
+
